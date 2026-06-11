@@ -4,6 +4,11 @@ const STORAGE_KEYS = {
   previewConfig: "rankingEngine.previewConfig"
 };
 
+const PREVIEW_FRAME_SIZE = {
+  width: 1920,
+  height: 1080
+};
+
 const DEFAULT_THEME = {
   headline: "TOP 5 SẢN PHẨM ĐÁNG MUA",
   category: "Sản phẩm",
@@ -168,6 +173,7 @@ function bindEvents() {
   els.togglePreviewBtn.addEventListener("click", togglePreviewPopup);
   els.closePreviewBtn.addEventListener("click", closePreviewPopup);
   els.refreshPreviewBtn.addEventListener("click", () => syncPreviewConfig({ reload: true }));
+  window.addEventListener("resize", resizePreviewFrame);
   els.clearFormBtn.addEventListener("click", clearProductForm);
   els.productForm.addEventListener("submit", saveProductFromForm);
   els.imageInput.addEventListener("input", () => {
@@ -768,6 +774,17 @@ function refreshPreviewFrame() {
 
   const previewUrl = `index.html?preview=1&t=${Date.now()}`;
   els.videoPreviewFrame.src = previewUrl;
+  resizePreviewFrame();
+}
+
+function resizePreviewFrame() {
+  const wrap = els.videoPreviewFrame?.parentElement;
+  if (!wrap || !els.videoPreviewFrame) {
+    return;
+  }
+
+  const scale = wrap.clientWidth / PREVIEW_FRAME_SIZE.width;
+  els.videoPreviewFrame.style.setProperty("--preview-frame-scale", String(scale));
 }
 
 function togglePreviewPopup() {
@@ -789,6 +806,7 @@ function setPreviewPopupState(isOpen) {
   els.togglePreviewBtn.textContent = state.isPreviewPopupOpen ? "Ẩn preview" : "Hiện preview";
 
   if (state.isPreviewPopupOpen) {
+    resizePreviewFrame();
     syncPreviewConfig({ reload: true });
   } else {
     clearTimeout(state.previewDebounceId);

@@ -2467,6 +2467,7 @@ body.preview-mode {
   position: relative;
   overflow: hidden;
   margin-top: 14px;
+  aspect-ratio: 16 / 9;
   border: 1px solid rgba(0, 229, 255, 0.18);
   border-radius: var(--radius-md);
   background: #05070b;
@@ -2474,11 +2475,15 @@ body.preview-mode {
 }
 
 .video-preview-frame-wrap iframe {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1920px;
+  height: 1080px;
   border: 0;
   background: #05070b;
+  transform: scale(var(--preview-frame-scale, 0.36));
+  transform-origin: top left;
 }
 
 .settings-rank {
