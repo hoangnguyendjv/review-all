@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cài đặt Video Ranking Engine</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="settings-body">
+    <main class="settings-shell">
+      <header class="settings-header glass-panel">
+        <div>
+          <p class="eyebrow">Trung tâm cấu hình</p>
+          <h1>Cài đặt giao diện & sản phẩm</h1>
+          <p>Quản lý nhiều bộ sản phẩm, lưu bộ đang áp dụng cho video và xuất file JSON để dùng lại.</p>
+        </div>
+      </header>
+
+      <section class="settings-grid">
+        <aside class="settings-panel glass-panel">
+          <p class="eyebrow">Bộ dữ liệu</p>
+          <label>
+            Chọn bộ sản phẩm
+            <select id="collectionSelect"></select>
+          </label>
+          <div class="button-row">
+            <button id="newCollectionBtn" class="button secondary" type="button">Tạo bộ mới</button>
+            <button id="deleteCollectionBtn" class="button danger" type="button">Xóa bộ</button>
+          </div>
+
+          <label>
+            Tên bộ sản phẩm
+            <input id="collectionNameInput" type="text" placeholder="Ví dụ: Điện thoại 2026" />
+          </label>
+
+          <label>
+            Tiêu đề intro
+            <input id="headlineInput" type="text" placeholder="TOP 5 SẢN PHẨM ĐÁNG MUA" />
+          </label>
+
+          <div class="form-row">
+            <label>
+              Danh mục
+              <input id="categoryInput" type="text" placeholder="Ví dụ: Laptop" />
+            </label>
+            <label>
+              Năm
+              <input id="yearInput" type="number" min="2020" max="2100" step="1" />
+            </label>
+          </div>
+
+          <label>
+            Theme
+            <select id="themePresetInput">
+              <option value="dark-tech">Dark Tech</option>
+              <option value="luxury-gold">Luxury Gold</option>
+              <option value="cyber-blue">Cyber Blue</option>
+              <option value="minimal-apple">Minimal Apple</option>
+            </select>
+          </label>
+
+          <label>
+            Bố cục video
+            <select id="layoutPresetInput">
+              <option value="classic-stage">Sân khấu cổ điển</option>
+              <option value="magazine-review">Tạp chí review</option>
+              <option value="score-arena">Đấu trường điểm số</option>
+              <option value="cinematic-poster">Poster điện ảnh</option>
+              <option value="broadcast-studio">Studio truyền hình</option>
+              <option value="neon-arena">Đấu trường neon</option>
+              <option value="premium-magazine">Tạp chí premium</option>
+              <option value="dashboard-pro">Bảng điều khiển Pro</option>
+              <option value="hero-split">Hero chia đôi</option>
+              <option value="award-night">Đêm trao giải</option>
+              <option value="minimal-luxe">Tối giản sang trọng</option>
+              <option value="tech-radar">Radar công nghệ</option>
+              <option value="social-shorts">Video ngắn mạng xã hội</option>
+            </select>
+          </label>
+
+          <div class="settings-subsection">
+            <h3>Hiệu ứng nền</h3>
+            <label>
+              Kiểu nền
+              <select id="backgroundEffectInput">
+                <option value="stage-halo">Hào quang sân khấu</option>
+                <option value="tech-grid">Lưới công nghệ</option>
+                <option value="neon-waves">Sóng neon</option>
+                <option value="star-field">Không gian sao</option>
+                <option value="data-rain">Mưa dữ liệu</option>
+                <option value="minimal">Tối giản</option>
+              </select>
+            </label>
+            <label>
+              Cường độ nền
+              <select id="backgroundIntensityInput">
+                <option value="low">Thấp</option>
+                <option value="medium">Vừa</option>
+                <option value="high">Cao</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="theme-grid">
+            <label>
+              Màu accent
+              <input id="accentColorInput" type="color" value="#00e5ff" />
+            </label>
+            <label>
+              Màu giải thưởng
+              <input id="awardColorInput" type="color" value="#ffd166" />
+            </label>
+            <label>
+              Màu nền
+              <input id="backgroundColorInput" type="color" value="#0f1115" />
+            </label>
+          </div>
+
+          <div class="settings-subsection">
+            <h3>Bo góc & khoảng cách</h3>
+            <div class="theme-grid">
+              <label>
+                Bo góc lớn
+                <input id="radiusLargeInput" type="number" min="0" max="48" step="1" />
+              </label>
+              <label>
+                Bo góc vừa
+                <input id="radiusMediumInput" type="number" min="0" max="36" step="1" />
+              </label>
+              <label>
+                Bo góc nhỏ
+                <input id="radiusSmallInput" type="number" min="0" max="24" step="1" />
+              </label>
+              <label>
+                Margin màn hình
+                <input id="pagePaddingInput" type="number" min="12" max="64" step="1" />
+              </label>
+              <label>
+                Khoảng cách khối
+                <input id="panelGapInput" type="number" min="8" max="48" step="1" />
+              </label>
+            </div>
+          </div>
+
+          <div class="settings-subsection">
+            <h3>Điều khiển trình chiếu</h3>
+            <label class="checkbox-label">
+              <input id="recordingEnabledInput" type="checkbox" />
+              Hiện nút bắt đầu
+            </label>
+            <label class="checkbox-label">
+              <input id="recordingModeInput" type="checkbox" />
+              Chế độ tối ưu khi quay bằng tool ngoài
+            </label>
+            <div class="form-row">
+              <label>
+                FPS mục tiêu khi quay ngoài
+                <select id="targetFpsInput">
+                  <option value="30">30 FPS</option>
+                  <option value="60">60 FPS</option>
+                </select>
+              </label>
+              <label>
+                Mức hiệu ứng
+                <select id="effectQualityInput">
+                  <option value="low">Thấp</option>
+                  <option value="medium">Vừa</option>
+                  <option value="high">Cao</option>
+                </select>
+              </label>
+            </div>
+            <label>
+              Mức confetti
+              <select id="confettiLevelInput">
+                <option value="low">Thấp</option>
+                <option value="medium">Vừa</option>
+                <option value="high">Cao</option>
+              </select>
+            </label>
+            <label class="checkbox-label">
+              <input id="preloadImagesInput" type="checkbox" />
+              Preload ảnh trước khi chạy
+            </label>
+            <label class="checkbox-label">
+              <input id="hideControlsWhenRecordingInput" type="checkbox" />
+              Ẩn control khi timeline đang chạy
+            </label>
+            <label class="checkbox-label">
+              <input id="syncTimelineOnRecordInput" type="checkbox" />
+              Đếm ngược rồi chạy timeline
+            </label>
+            <label>
+              Số giây đếm ngược
+              <select id="countdownSecondsInput">
+                <option value="3">3 giây</option>
+                <option value="5">5 giây</option>
+              </select>
+            </label>
+            <label class="checkbox-label">
+              <input id="autoStopOnCompleteInput" type="checkbox" />
+              Dừng ở màn cuối khi video kết thúc
+            </label>
+          </div>
+
+          <div class="settings-subsection">
+            <div class="panel-title-row compact-row">
+              <h3>Mẫu tiêu chí điểm</h3>
+              <button id="addCriteriaTemplateBtn" class="button secondary small-button" type="button">Thêm mẫu</button>
+            </div>
+            <div id="criteriaTemplateList" class="dynamic-row-list"></div>
+          </div>
+
+          <div class="file-tools">
+            <button id="exportJsonBtn" class="button secondary" type="button">Xuất JSON</button>
+            <label class="button secondary file-button">
+              Nhập JSON
+              <input id="importJsonInput" type="file" accept="application/json,.json" />
+            </label>
+          </div>
+
+          <div class="settings-subsection ai-json-import">
+            <h3>Import từ AI JSON</h3>
+            <p class="helper-text">Dán JSON AI tạo vào đây, kiểm tra trước rồi import thành bộ sản phẩm mới.</p>
+            <textarea
+              id="aiJsonInput"
+              rows="8"
+              spellcheck="false"
+              placeholder='{"name":"Top 5 sản phẩm","products":[{"rank":1,"name":"Sản phẩm A","score":9.8}]}'
+            ></textarea>
+            <div class="button-row">
+              <button id="previewAiJsonBtn" class="button secondary" type="button">Kiểm tra JSON</button>
+              <button id="clearAiJsonBtn" class="button secondary" type="button">Xóa nội dung</button>
+              <button id="importAiJsonBtn" class="button primary" type="button" disabled>Import JSON này</button>
+            </div>
+            <div id="aiJsonValidation" class="ai-json-validation" aria-live="polite"></div>
+            <div id="aiJsonPreview" class="ai-json-preview" hidden></div>
+          </div>
+
+          <p id="statusText" class="status-text">Sẵn sàng cấu hình.</p>
+        </aside>
+
+        <section class="settings-panel glass-panel product-editor">
+          <div class="panel-title-row">
+            <div>
+              <p class="eyebrow">Sản phẩm</p>
+              <h2 id="editorTitle">Thêm sản phẩm</h2>
+            </div>
+            <button id="clearFormBtn" class="button secondary" type="button">Làm mới form</button>
+          </div>
+
+          <form id="productForm" class="product-form">
+            <input id="editingIndexInput" type="hidden" value="" />
+            <div class="form-row">
+              <label>
+                Thứ hạng
+                <input id="rankInput" type="number" min="1" step="1" required />
+              </label>
+              <label>
+                Điểm
+                <input id="scoreInput" type="number" min="0" max="10" step="0.1" required />
+              </label>
+            </div>
+
+            <label>
+              Tên sản phẩm
+              <input id="nameInput" type="text" required />
+            </label>
+
+            <label class="image-picker">
+              Ảnh sản phẩm
+              <input id="imageInput" type="text" placeholder="Dán URL ảnh hoặc chọn file từ máy" />
+              <div class="image-picker-actions">
+                <label class="button secondary file-button">
+                  Chọn ảnh local
+                  <input id="imageFileInput" type="file" accept="image/*" />
+                </label>
+                <button id="clearImageBtn" class="button secondary" type="button">Xóa ảnh</button>
+              </div>
+              <div id="imagePreviewWrap" class="image-preview-wrap" hidden>
+                <img id="imagePreview" alt="Preview ảnh sản phẩm" />
+                <span id="imagePreviewText">Đã chọn ảnh</span>
+              </div>
+            </label>
+
+            <label>
+              Badge / danh hiệu
+              <input id="badgeInput" type="text" placeholder="Ví dụ: Quán quân toàn diện" />
+            </label>
+
+            <div class="criteria-editor">
+              <div class="panel-title-row compact-row">
+                <h3>Điểm thành phần</h3>
+                <button id="addCriteriaBtn" class="button secondary small-button" type="button">Thêm tiêu chí</button>
+              </div>
+              <div id="criteriaEditorList" class="dynamic-row-list"></div>
+            </div>
+
+            <div class="form-row">
+              <div class="criteria-editor">
+                <div class="panel-title-row compact-row">
+                  <h3>Ưu điểm</h3>
+                  <button id="addProsBtn" class="button secondary small-button" type="button">Thêm ưu điểm</button>
+                </div>
+                <div id="prosEditorList" class="dynamic-row-list"></div>
+              </div>
+              <div class="criteria-editor">
+                <div class="panel-title-row compact-row">
+                  <h3>Nhược điểm</h3>
+                  <button id="addConsBtn" class="button secondary small-button" type="button">Thêm nhược điểm</button>
+                </div>
+                <div id="consEditorList" class="dynamic-row-list"></div>
+              </div>
+            </div>
+
+            <label>
+              Đánh giá
+              <textarea id="descriptionInput" rows="5" required></textarea>
+            </label>
+
+            <button class="button primary" type="submit">Lưu sản phẩm</button>
+          </form>
+        </section>
+
+        <section class="settings-panel glass-panel product-list-panel">
+          <div class="panel-title-row">
+            <div>
+              <p class="eyebrow">Danh sách hiện tại</p>
+              <h2 id="productCountText">0 sản phẩm</h2>
+            </div>
+          </div>
+          <div id="settingsProductList" class="settings-product-list"></div>
+        </section>
+
+      </section>
+
+      <div id="previewPopup" class="preview-popup glass-panel" hidden>
+        <div class="panel-title-row">
+          <div>
+            <p class="eyebrow">Preview</p>
+            <h2>Xem trước video</h2>
+          </div>
+          <div class="preview-popup-actions">
+            <button id="refreshPreviewBtn" class="button secondary small-button" type="button">Cập nhật</button>
+            <button id="closePreviewBtn" class="button secondary small-button" type="button">Đóng</button>
+          </div>
+        </div>
+        <p class="helper-text">Preview dùng cấu hình tạm, không ảnh hưởng màn video thật cho đến khi bấm Lưu & áp dụng.</p>
+        <div class="video-preview-frame-wrap">
+          <iframe id="videoPreviewFrame" src="index.html?preview=1" title="Preview video ranking"></iframe>
+        </div>
+      </div>
+
+      <footer class="settings-sticky-footer glass-panel">
+        <p>Lưu cấu hình hiện tại và áp dụng ngay cho màn video.</p>
+        <div class="settings-actions">
+          <button id="togglePreviewBtn" class="button secondary" type="button">Hiện preview</button>
+          <a href="index.html" class="button secondary">Xem video</a>
+          <button id="applyConfigBtn" class="button primary" type="button">Lưu & áp dụng</button>
+        </div>
+      </footer>
+    </main>
+
+    <script src="settings.js"></script>
+  </body>
+</html>

@@ -1,0 +1,112 @@
+[
+  {
+    "rank": 1,
+    "name": "Apex Vision Pro",
+    "score": 9.8,
+    "badge": "Quán quân toàn diện",
+    "criteria": {
+      "Thiết kế": 9.7,
+      "Hiệu năng": 9.9,
+      "Giá trị": 9.2,
+      "Trải nghiệm": 9.8
+    },
+    "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=900&q=80",
+    "pros": [
+      "Màn hình sắc nét hàng đầu",
+      "Thiết kế titan cao cấp",
+      "Tối ưu xuất sắc cho sáng tạo nội dung"
+    ],
+    "cons": [
+      "Mức giá rất cao"
+    ],
+    "description": "Apex Vision Pro giành vị trí số 1 nhờ màn hình điện ảnh, hiệu năng chuyên nghiệp và trải nghiệm tổng thể hoàn thiện nhất trong bảng xếp hạng."
+  },
+  {
+    "rank": 2,
+    "name": "NovaBook Air X",
+    "score": 9.4,
+    "badge": "Á quân cân bằng",
+    "criteria": {
+      "Thiết kế": 9.5,
+      "Hiệu năng": 9.3,
+      "Giá trị": 9.1,
+      "Trải nghiệm": 9.4
+    },
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=80",
+    "pros": [
+      "Thân máy siêu nhẹ",
+      "Pin đủ dùng cả ngày",
+      "Hiệu năng êm và ổn định"
+    ],
+    "cons": [
+      "Số lượng cổng kết nối còn hạn chế"
+    ],
+    "description": "NovaBook Air X là lựa chọn rất dễ đề xuất cho người cần một chiếc laptop tinh gọn, nhanh, yên tĩnh và luôn sẵn sàng mang đi làm việc."
+  },
+  {
+    "rank": 3,
+    "name": "PulseBuds Max",
+    "score": 9.1,
+    "badge": "Âm thanh đáng mua",
+    "criteria": {
+      "Thiết kế": 8.9,
+      "Hiệu năng": 9.2,
+      "Giá trị": 9.0,
+      "Trải nghiệm": 9.1
+    },
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80",
+    "pros": [
+      "Chống ồn rất ấn tượng",
+      "Đeo lâu vẫn thoải mái",
+      "Chất âm cân bằng, dễ nghe"
+    ],
+    "cons": [
+      "Hộp sạc hơi lớn"
+    ],
+    "description": "PulseBuds Max mang lại trải nghiệm nghe cao cấp với khả năng cách âm tốt, cảm giác đeo thoải mái và chất âm phù hợp nhiều thể loại."
+  },
+  {
+    "rank": 4,
+    "name": "OrbitCam Studio",
+    "score": 8.9,
+    "badge": "Tối ưu livestream",
+    "criteria": {
+      "Thiết kế": 8.7,
+      "Hiệu năng": 9.0,
+      "Giá trị": 8.6,
+      "Trải nghiệm": 8.9
+    },
+    "image": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=900&q=80",
+    "pros": [
+      "Hình ảnh 4K sắc nét",
+      "Lấy nét tự động đáng tin cậy",
+      "Xử lý thiếu sáng tốt"
+    ],
+    "cons": [
+      "Phần mềm cần thời gian thiết lập"
+    ],
+    "description": "OrbitCam Studio xứng đáng có mặt trong danh sách nhờ video sắc nét, lấy nét ổn định và chất hình nâng cấp rõ rệt cho gọi video, livestream và quay sản phẩm."
+  },
+  {
+    "rank": 5,
+    "name": "VoltCharge Dock",
+    "score": 8.7,
+    "badge": "Gọn bàn làm việc",
+    "criteria": {
+      "Thiết kế": 8.8,
+      "Hiệu năng": 8.6,
+      "Giá trị": 8.4,
+      "Trải nghiệm": 8.7
+    },
+    "image": "https://images.unsplash.com/photo-1609592806596-b43bada2f305?auto=format&fit=crop&w=900&q=80",
+    "pros": [
+      "Giúp bàn làm việc gọn hơn",
+      "Sạc nhanh nhiều thiết bị",
+      "Thiết kế nhỏ gọn và cao cấp"
+    ],
+    "cons": [
+      "Không kèm củ sạc"
+    ],
+    "description": "VoltCharge Dock mở đầu bảng xếp hạng với thiết kế đẹp, tốc độ sạc ổn định và kiểu dáng giúp góc làm việc hằng ngày trở nên gọn gàng hơn."
+  }
+]
